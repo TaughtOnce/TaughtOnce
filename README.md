@@ -1,10 +1,16 @@
 # TaughtOnce
 
-**Which instructions should your next AI inherit?**
+**Which instructions should follow you into your next AI chat?**
 
-“Use plain English” can follow you from one project to another. “Keep the pilot under $500” belongs to the pilot. But if you saved two default currencies, which one should the next tool use?
+[**Handoff**](https://github.com/TaughtOnce/handoff) turns labeled notes into a prompt you can read before sharing. The prototype runs locally in Python with fictional data and no API key.
 
-[**Handoff**](https://github.com/TaughtOnce/handoff) is our local Python prototype. It turns labeled notes into a prompt you can read before sharing. The examples use fictional data and run without an API key.
+## One brief, two audiences
+
+An agency quotes $8,000 for a redesign. The client needs the price. The team also needs its $6,500 delivery cost to check the margin.
+
+[Compare the two prompts](https://github.com/TaughtOnce/handoff#one-brief-two-audiences) to see what changes when you switch readers. The cost stays in the team prompt because the author labeled it as an internal instruction. Anything in the shared task goes to both readers.
+
+[Try the token unlock and release notes examples](https://github.com/TaughtOnce/handoff#try-another-audience)
 
 ## Inside the experiments
 
